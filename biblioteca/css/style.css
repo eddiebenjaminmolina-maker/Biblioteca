@@ -1,0 +1,132 @@
+* {
+    box-sizing: border-box;
+}
+
+body {
+    font-family: Arial, Helvetica, sans-serif;
+    margin: 0;
+    background-color: #fffbfb;
+    color: #333;
+}
+
+header {
+    background-color: #2c3e50;
+    color: white;
+    padding: 15px 30px;
+}
+
+header h1 {
+    margin: 0 0 10px 0;
+    font-size: 22px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-right: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+main {
+    max-width: 900px;
+    margin: 20px auto;
+    background: white;
+    padding: 20px 30px;
+    border-radius: 5px;
+}
+
+table {
+    width: 100%;
+    border-collapse: collapse;
+    margin-top: 15px;
+}
+
+th, td {
+    text-align: left;
+    padding: 8px 10px;
+    border-bottom: 1px solid #ddd;
+}
+
+th {
+    background-color: #ecf0f1;
+}
+
+tr.vencido {
+    background-color: #fdecea;
+}
+
+form label {
+    display: block;
+    margin-bottom: 12px;
+}
+
+form input, form select {
+    display: block;
+    width: 100%;
+    padding: 6px;
+    margin-top: 4px;
+    border: 1px solid #ccc;
+    border-radius: 3px;
+}
+
+button, .boton {
+    display: inline-block;
+    background-color: #2c3e50;
+    color: white;
+    border: none;
+    padding: 8px 16px;
+    border-radius: 3px;
+    cursor: pointer;
+    text-decoration: none;
+    margin-bottom: 10px;
+}
+
+button:hover, .boton:hover {
+    background-color: #1a252f;
+}
+
+.tarjetas {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+}
+
+.tarjeta {
+    background: #ecf0f1;
+    padding: 15px 20px;
+    border-radius: 5px;
+    text-align: center;
+    flex: 1;
+    min-width: 120px;
+}
+
+.tarjeta h3 {
+    margin: 0;
+    font-size: 28px;
+}
+
+.tarjeta.alerta {
+    background-color: #fdecea;
+    color: #c0392b;
+}
+
+.mensaje {
+    padding: 10px;
+    background-color: #d4edda;
+    border-radius: 3px;
+    margin: 10px 0;
+}
+
+.mensaje.error {
+    background-color: #f8d7da;
+}
+
+footer {
+    text-align: center;
+    padding: 15px;
+    color: #777;
+    font-size: 13px;
+}
